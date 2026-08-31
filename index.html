@@ -26,6 +26,7 @@
                         'bike-primary': '#E76F51',
                         'bike-primary-bg': 'rgba(231, 111, 81, 0.1)',
                         'bike-description-color': 'rgba(0, 0, 0, 0.8)',
+                        'card-description-color': 'rgba(108, 108, 108, 1)',
                     }
                 }
             }
@@ -157,21 +158,62 @@
     </header>
     <main class="md:container md:mx-auto">
         <!-- featured bike -->
-        <section class="space-y-12 pb-32">
+        <section class="space-y-12">
             <div>
                 <h3 class="text-2xl  lg:text-5xl text-black font-semibold text-center">Featured Bikes In This Year</h3>
                 <p class="text-bike-primary text-sm text-center font-semibold">Best bike collection</p>
                 <hr class="border-bike-primary w-16 mx-auto">
             </div>
             <div class="flex flex-col lg:flex-row gap-20 justify-around items-center">
-                <div >
+                <div>
                     <img src="images/others/feature-bike.png" alt="R15" class="grayscale " />
                 </div>
-                <div >
-                    <img src="images/others/feature-bike.png" alt="R15"/>
+                <div>
+                    <img src="images/others/feature-bike.png" alt="R15" />
                 </div>
                 <div>
                     <img src="images/others/feature-bike.png" alt="R15" class="grayscale " />
+                </div>
+            </div>
+        </section>
+
+        <!-- latest bike  -->
+        <section class="my-32">
+            <h3 class="text-5xl mb-12 font-semibold text-center">latest Bikes</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 p-4">
+                <!-- first-card -->
+                <div class="card bg-base-100 shadow-xl">
+                    <figure><img src="images/others/latest1.png" alt="Shoes" /></figure>
+                    <div class="card-body">
+                        <h2 class="card-title text-3xl">Ducati XDIAVEL S-73</h2>
+                        <p class="text-card-description-color">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus, fermentum amet faucibus sed id nisi lectus at.</p>
+                        <div class="card-actions mt-8">
+                            <button class="btn bg-bike-primary text-white text-lg font-medium uppercase">Purchase</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- second-card -->
+                 <div class="card bg-base-100 shadow-xl">
+                     <figure><img src="images/others/latest2.png" alt="Shoes" /></figure>
+                    <div class="card-body">
+                        <h2 class="card-title text-3xl">Motorcycles & Scooters</h2>
+                        <p class="text-card-description-color">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus, fermentum amet faucibus sed id nisi lectus at.</p>
+                        <div class="card-actions mt-8">
+                            <button class="btn bg-bike-primary text-white text-lg font-medium uppercase">Purchase</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- third-card -->
+                 <div class="card bg-base-100 shadow-xl">
+                     <figure><img src="images/others/latest3.png" alt="Shoes" /></figure>
+                    <div class="card-body">
+                        <h2 class="card-title text-3xl">2021 Honda CBR500R</h2>
+                        <p class="text-card-description-color">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus, fermentum amet faucibus sed id nisi lectus at.</p>
+                        <div class="card-actions mt-8">
+                            <button class="btn bg-bike-primary text-white text-lg font-medium uppercase">Purchase</button>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
